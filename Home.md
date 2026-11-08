@@ -12,7 +12,7 @@
 **Tecnicatura Universitaria en Programación**
 UTN Sede San Rafael Mendoza - Argentina | Octubre 2026
 
-[🌐 Demo en Producción](https://bitwars-sport.vercel.app/) · [📂 Repositorio](#) · [👥 Equipo](Equipo)
+[🌐 Demo en Producción](https://bitwars-sport.vercel.app/) · [📂 Repositorio](https://github.com/HotCode2025/Bitwars-Cuarto-Semestre-Proyecto-Integrador) · [👥 Equipo](Equipo)
 
 </div>
 
